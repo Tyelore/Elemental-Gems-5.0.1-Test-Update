@@ -1,0 +1,37 @@
+name: ElementGems
+version: 5.0.1
+main: com.elementalgems.ElementalGemsPlugin
+api-version: '26.1'
+author: Tyelore
+description: 24 hand-built elemental gems with distinct passives, abilities and ultimates, a clean codex GUI, status-effect combat and PvP progression.
+softdepend: [WorldGuard, GriefPrevention]
+commands:
+  gem:
+    description: The ElementGems hub - codex, help, gem info, status and admin tools.
+    aliases: [gems, eg, elementgems, blissgems]
+    usage: /gems [menu|help|list|info|status|recipes|config]
+  ability:
+    description: Cast Ability 1 or 2 from the gem in your offhand.
+    usage: /ability <1|2>
+  ultimate:
+    description: Cast the ultimate of your Tier III gem.
+    usage: /ultimate
+  trust:
+    description: Protect a player from your gem abilities.
+    usage: /trust <player>
+    aliases: [egtrust]
+  trustlist:
+    description: List the players you trust.
+    usage: /trustlist
+    aliases: [egtrustlist]
+  untrust:
+    description: Remove a player from your trust list.
+    usage: /untrust <player>
+    aliases: [eguntrust]
+  toggle:
+    description: Personal settings - hotkeys and the action-bar HUD.
+    usage: /toggle <hotkeys|hud>
+permissions:
+  elementgems.admin:
+    description: Gives access to ElementGems administrative commands.
+    default: op

@@ -1,0 +1,47 @@
+# ═══════════════════════════════════════════════════════════════
+#  ElementGems 5.0.1 — configuration
+#  Trust lists and gem limits are stored here too (written by commands).
+#  Everything below can be edited in-game with /gems config (operators only).
+#  Per-gem and per-ability values (enabled, cooldown, damage, duration) live in gems.yml.
+# ═══════════════════════════════════════════════════════════════
+
+# How many gems a player may carry at once.
+default-gem-limit: 1
+limits: {}     # per-player override, managed by /gems allowance
+trusted: {}    # managed by /trust and /untrust
+
+controls:
+  # F = Ability I, Shift+F = Ability II, hold Shift then F = Ultimate.
+  # Players can also switch this off for themselves with /toggle hotkeys.
+  hotkeys: true
+  # How long Shift must be held (in ticks, 20 = 1s) before F fires the ultimate instead of Ability II.
+  ultimate-prime-ticks: 25
+
+combat:
+  # Scales every point of ability damage (1.0 = as designed).
+  damage-multiplier: 1.0
+  # Scales every ability cooldown (0.5 = twice as fast, 2.0 = twice as slow).
+  cooldown-multiplier: 1.0
+  # Minimum gap between any two casts by the same player.
+  global-cooldown-milliseconds: 900
+  # When true, abilities can also hurt passive mobs (animals, villagers). Hostile mobs and players are always valid.
+  affect-passive-mobs: false
+
+fx:
+  # Particle amount multiplier. Lower it (0.4 - 0.7) if a busy server lags during ultimates.
+  density: 1.0
+  # Awakened (Tier III) halo above the head: BOTH, DISPLAY (floating gem only), PARTICLES (ring only) or OFF.
+  awakened-halo: BOTH
+
+terrain-effects:
+  # The few abilities that place real temporary blocks (Terra pillar, Glacier rink and frost walking).
+  # Everything restores itself. Disable to make them purely visual.
+  enabled: true
+  # Refuse to edit terrain when a claim plugin we cannot query is installed.
+  fail-closed-on-unknown-protection-plugin: true
+
+trader:
+  # Emerald prices at the Elemental Trader (Trader Token).
+  energy-price: 12
+  repair-price: 24
+  restoration-price: 48
